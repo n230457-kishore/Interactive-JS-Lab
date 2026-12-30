@@ -1,9 +1,9 @@
 const menu = [
-    { id: 1, name: "Veg Fried Rice", price: 80 },
-    { id: 2, name: "Chicken Biryani", price: 150 },
-    { id: 3, name: "Masala Dosa", price: 60 },
-    { id: 4, name: "Sandwich", price: 50 },
-    { id: 5, name: "Fresh Juice", price: 40 }
+    { id: 1, name: "Veg Fried Rice", price: 80, bg: "rice" },
+    { id: 2, name: "Chicken Biryani", price: 150, bg: "biryani" },
+    { id: 3, name: "Masala Dosa", price: 60, bg: "dosa" },
+    { id: 4, name: "Sandwich", price: 50, bg: "sandwich" },
+    { id: 5, name: "Fresh Juice", price: 40, bg: "juice" }
 ];
 
 let cart = [];
@@ -13,7 +13,7 @@ const money = amount => `₹${amount.toFixed(2)}`;
 
 // Display food menu
 get("foodMenu").innerHTML = menu.map(food => `
-    <article class="food-card">
+    <article class="food-card ${food.bg}">
         <h3>${food.name}</h3>
         <p>${money(food.price)}</p>
         <button onclick="addToCart(${food.id})">
@@ -135,3 +135,28 @@ get("orderBtn").onclick = function () {
 };
 
 renderCart();
+// 1. Typed.js
+new Typed("#typing", {
+    strings: [
+        "Welcome to Campus Canteen!",
+        "Order Your Favourite Food!",
+        "Fresh Food, Happy Campus!"
+    ],
+    typeSpeed: 100,
+    backSpeed: 45,
+    loop: true
+});
+
+// 2. Vanilla Tilt.js
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.2
+});
+
+// 3. AOS
+AOS.init({
+    duration: 1000,
+    once: true
+});

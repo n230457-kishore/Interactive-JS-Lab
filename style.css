@@ -1,23 +1,28 @@
 * {
     box-sizing: border-box;
+    
 }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f2f5f8;
-    color: #243247;
+    color: #dc8d39;
 }
 
 header {
-    background: #173b67;
+    background: #2ac9d1;
     color: white;
     text-align: center;
     padding: 25px;
+    background-image:url("traditional-presentation-of-south-indian-foods_1177187-245524.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 
 nav {
-    background: #24558c;
+    background: #15c430;
     text-align: center;
     padding: 12px;
 }
@@ -33,6 +38,7 @@ main {
     max-width: 1000px;
     margin: auto;
     padding: 15px;
+    
 }
 
 section {
@@ -41,10 +47,12 @@ section {
     margin-bottom: 20px;
     border-radius: 10px;
     box-shadow: 0 2px 8px #00000015;
+    
+    
 }
 
 h2 {
-    color: #173b67;
+    color: #2ac9d1;
 }
 
 .menu-grid {
@@ -62,7 +70,7 @@ h2 {
 }
 
 button {
-    background: #2463a6;
+    background: #0ca8dc;
     color: white;
     border: none;
     border-radius: 5px;
@@ -134,4 +142,52 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+}
+#typing {
+    font-size: 20px;
+    color: #e22424;
+}
+
+.food-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #00000015;
+}
+
+.food-card:hover {
+    background: #dcecff;
+}
+.food-card {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 220px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.rice {
+    background-image: url("photo-1708782345014-db93ddd5608f.avif");
+}
+
+.biryani {
+    background-image: url("photo-1631515243349-e0cb75fb8d3a.avif");
+}
+
+.dosa {
+    background-image: url("masala dosa.jpg");
+}
+
+.sandwich {
+    background-image: url("sandwich.jpg");
+}
+
+.juice {
+    background-image: url("juice.jpg");
+}
+.food-card h3,
+.food-card p {
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 5px;
+    border-radius: 5px;
 }
